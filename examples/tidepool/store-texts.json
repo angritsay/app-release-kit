@@ -1,0 +1,22 @@
+{
+  "app": "Tidepool",
+  "version": "1.0",
+  "locales": {
+    "en-US": {
+      "name": "Tidepool",
+      "subtitle": "Know when to swim today",
+      "promotionalText": "Tide, wind, waves and water temperature for your beach, turned into one answer: the best time to swim in the next 12 hours.",
+      "description": "Tidepool answers one question for open-water swimmers: can I swim at my beach today, and when is best?\n\nIt reads the tide, wind, waves and water temperature for your beach and shows the next 12 hours as one coloured strip. The best swim window sits on top, so you decide in one look.\n\nTurn on alerts and Tidepool tells you an hour before a good window opens.\n\nWhat you get:\n- The best swim window for your beach, today\n- A 12-hour strip with tide, wind and waves in one view\n- Water temperature from a marine forecast, labelled as a forecast\n- An alert one hour before a good window\n- The last forecast when you are offline, with its time\n\nNo account and no ads. Tidepool starts with three beaches near Lisbon.\n\nTidepool is a guide, not a lifeguard. Always check local flags and conditions before you swim.",
+      "keywords": "tide,tides,open water,sea,ocean,beach,wind,waves,forecast,lisbon,cascais,cold water",
+      "whatsNew": "First version: swim windows, alerts and water temperature for Carcavelos, Caxias and Cascais."
+    },
+    "pt-PT": {
+      "name": "Tidepool",
+      "subtitle": "Saiba quando nadar hoje",
+      "promotionalText": "Maré, vento, ondas e temperatura da água na sua praia, numa só resposta: a melhor hora para nadar nas próximas 12 horas.",
+      "description": "O Tidepool responde a uma pergunta de quem nada em águas abertas: posso nadar hoje na minha praia, e a que horas é melhor?\n\nLê a maré, o vento, as ondas e a temperatura da água da sua praia e mostra as próximas 12 horas numa só faixa colorida. A melhor janela fica no topo, para decidir num relance.\n\nAtive os alertas e o Tidepool avisa uma hora antes de abrir uma boa janela.\n\nSem conta e sem anúncios. O Tidepool começa com três praias perto de Lisboa.\n\nO Tidepool é um guia, não um nadador-salvador. Confirme sempre as bandeiras e as condições locais antes de nadar.",
+      "keywords": "maré,marés,mar,oceano,praia,vento,ondas,previsão,lisboa,cascais,água fria,natação",
+      "whatsNew": "Primeira versão: janelas para nadar, alertas e temperatura da água em Carcavelos, Caxias e Cascais."
+    }
+  }
+}
