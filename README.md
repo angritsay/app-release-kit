@@ -1,14 +1,18 @@
 # app-release-kit
 
-Claude skills and checklists that get an iPhone app through App Review and into many languages, release after release, without CI minutes.
+**Agents can build an iPhone app in weeks. The release is still on you.**
 
-For: designers, PMs and founders who ship an iOS app with Claude Code or claude.ai and do the release work themselves.
+App Review reads your review notes, opens every paid screen and checks your privacy answers. Your store texts have to fit Apple's limits in every language. After launch, your site, posts and screenshots still describe the old version. These five Claude skills and one small checker do that release work with you, build after build, on your own computer, so they spend no CI minutes.
+
+For designers, PMs and founders who ship an iOS app with Claude Code or claude.ai and do the release themselves.
 
 ```
 rejection-log ──▶ ship-ready-check ──▶ review-notes ──┐
                                                        ├──▶ submit ──▶ release-sweep
                      store-texts (every language) ─────┘
 ```
+
+See it work first: [`examples/tidepool`](examples/tidepool) has a made-up swim app's ship-ready report, review notes, store texts in two languages and a release sweep.
 
 ## Start in two minutes
 
@@ -47,6 +51,8 @@ node --test
 
 ## Credits
 
-Made by [Nastia Gritsay](https://github.com/angritsay). The method grew out of shipping an iPhone app built with AI agents, where every App Review rejection became a check.
+Made by [Nastia Gritsay](https://github.com/angritsay), a product designer who builds with AI agents. It grew out of the release work on an iPhone app that agents wrote most of. The rejection log is the habit that makes it repeatable: a reason written down once becomes a check on every build.
+
+If it gets one release through faster, a ⭐ helps other makers find it. More kits like this: [my GitHub](https://github.com/angritsay).
 
 Code under MIT, written method under CC BY 4.0. See `LICENSE` and `LICENSE-docs.md`.
