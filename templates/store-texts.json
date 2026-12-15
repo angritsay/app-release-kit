@@ -1,0 +1,14 @@
+{
+  "app": "[App name]",
+  "version": "[version]",
+  "locales": {
+    "en-US": {
+      "name": "",
+      "subtitle": "",
+      "promotionalText": "",
+      "description": "",
+      "keywords": "",
+      "whatsNew": ""
+    }
+  }
+}
